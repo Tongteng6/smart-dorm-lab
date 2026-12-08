@@ -205,11 +205,18 @@ Tests run: 15, Failure: 0, Error: 0, Pass: 15, Ignore: 0
 
 ## 八、演示录屏
 
-[![点击播放演示录屏](docs/images/01-home.jpeg)](docs/demo/demo.mp4)
+### 12 秒动图（README 内直接播放）
 
-▶ **点上方图片或用这个链接播放：[docs/demo/demo.mp4](docs/demo/demo.mp4)**（时长 29 秒，720×1554，H.264，约 0.5MB）
+![演示动图](docs/demo/demo-preview.gif)
 
-录制方式：通过 `hdc` 对模拟器逐帧抓屏（约 4 帧/秒）后合成 H.264 视频，**画面为应用真实运行结果，无剪辑、无后期合成的界面**。
+### 完整录屏（29 秒 · H.264 · 720×1554）
+
+- **在线播放**：<https://github.com/Tongteng6/smart-dorm-lab/blob/main/docs/demo/demo.mp4>
+- **直接下载**（若浏览器不内嵌播放，用这个链接另存后本地播放）：<https://github.com/Tongteng6/smart-dorm-lab/raw/main/docs/demo/demo.mp4>
+- **仓库内文件**：[docs/demo/demo.mp4](docs/demo/demo.mp4)
+
+> 录制方式：通过 `hdc` 对模拟器逐帧抓屏（约 4 帧/秒）后合成 H.264（Main Profile / yuv420p / faststart）。
+> 画面为应用**真实运行结果**，无剪辑、无二次合成界面。
 
 演示内容：
 
