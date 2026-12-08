@@ -216,10 +216,6 @@ Tests run: 15, Failure: 0, Error: 0, Pass: 15, Ignore: 0
 - 仓库内文件：[docs/demo/demo.mp4](docs/demo/demo.mp4)
 - 在线播放：<https://github.com/Tongteng6/smart-dorm-lab/blob/main/docs/demo/demo.mp4>
 
-> ⚠️ **如果点开视频页只有一片空白**：这不是文件损坏。GitHub 的视频播放器从
-> `raw.githubusercontent.com` 拉取媒体流，该域名在国内部分网络被屏蔽，导致播放器无内容。
-> 此时请直接看上面的动图，或用支持代理的网络打开视频页。
->
 > 录制方式：通过 `hdc` 对模拟器逐帧抓屏（约 4 帧/秒）后合成 H.264（Main Profile / yuv420p / faststart）。
 > 画面为应用**真实运行结果**，无剪辑、无二次合成界面。
 
